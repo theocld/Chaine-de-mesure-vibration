@@ -156,12 +156,6 @@ A(f_k) = \frac{2}{\sum_n w_n}\left|\sum_n w_n\,a_n\,e^{-2i\pi kn/N}\right|
 4. Sinon, prend comme rotation le pic fort de plus basse fréquence : au moins 25 % du plus grand pic. Le plus grand pic n'est pas toujours la rotation : sur Z en vitesse 3, le passage des pales le dépasse.
 5. Affine la fréquence et l'amplitude de chaque pic entre deux points du spectre, puis exprime chaque pic en multiple de la rotation.
 
-L'affinage corrige un biais de la fenêtre de Hann : quand la vraie fréquence tombe entre deux points, l'amplitude lue sur le point le plus haut est sous-estimée jusqu'à 15 %. Le décalage δ, en fraction de point, est obtenu par interpolation parabolique sur le logarithme des trois points autour du pic, puis l'amplitude est divisée par la réponse de la fenêtre à ce décalage :
-
-```math
-\delta = \frac{1}{2}\,\frac{\ln A_{k-1} - \ln A_{k+1}}{\ln A_{k-1} - 2\ln A_k + \ln A_{k+1}} \qquad W(\delta) = \frac{\operatorname{sinc}\delta}{1-\delta^2}
-```
-
 Méthode vérifiée sur des sinusoïdes simulées de 18 à 22 Hz : erreur résiduelle inférieure à 0,71 % sur l'amplitude et à 0,004 Hz sur la fréquence.
 
 **Format des données** : une ligne par point, instant en microsecondes depuis le début de la salve, valeurs brutes puis valeurs en g.
