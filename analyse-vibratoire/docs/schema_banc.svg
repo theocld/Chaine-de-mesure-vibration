@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="560" fill="#FFFFFF"/>
+  <defs>
+    <marker id="fleche" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111827"/>
+    </marker>
+    <marker id="fleche-gris" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/>
+    </marker>
+  </defs>
+
+  <!-- PC -->
+  <rect x="120" y="40" width="190" height="90" rx="8" fill="#F2F4F7" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="215" y="68" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">PC</text>
+  <text x="215" y="92" text-anchor="middle" font-size="13" fill="#111827">capture.py : fichier CSV</text>
+  <text x="215" y="112" text-anchor="middle" font-size="13" fill="#111827">analyse.py : spectre, pics</text>
+
+  <!-- liaisons PC - ESP32 -->
+  <line x1="150" y1="130" x2="150" y2="230" stroke="#9CA3AF" stroke-width="4"/>
+  <text x="140" y="176" text-anchor="end" font-size="13" fill="#374151">USB</text>
+  <text x="140" y="193" text-anchor="end" font-size="13" fill="#374151">alimentation</text>
+  <line x1="280" y1="226" x2="280" y2="136" stroke="#4B5563" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#fleche-gris)"/>
+  <text x="290" y="176" font-size="13" fill="#374151">Wi-Fi, TCP 5000</text>
+  <text x="290" y="193" font-size="13" fill="#374151">salves de 2048 points</text>
+
+  <!-- ESP32 -->
+  <rect x="120" y="230" width="190" height="80" rx="8" fill="#1F2937"/>
+  <text x="215" y="257" text-anchor="middle" font-size="16" font-weight="bold" fill="#FFFFFF">ESP32</text>
+  <text x="215" y="277" text-anchor="middle" font-size="13" fill="#E5E7EB">MicroPython</text>
+  <text x="215" y="296" text-anchor="middle" font-size="13" fill="#E5E7EB">500 Hz, 4,1 s par salve</text>
+
+  <!-- sol -->
+  <line x1="380" y1="530" x2="940" y2="530" stroke="#D1D5DB" stroke-width="2"/>
+
+  <!-- pied et câble secteur -->
+  <path d="M568,505 C520,520 470,528 420,528" fill="none" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="412" y="524" text-anchor="end" font-size="13" fill="#374151">secteur 50 Hz</text>
+  <line x1="575" y1="505" x2="470" y2="527" stroke="#D1D5DB" stroke-width="8" stroke-linecap="round"/>
+  <line x1="575" y1="505" x2="680" y2="527" stroke="#D1D5DB" stroke-width="8" stroke-linecap="round"/>
+  <rect x="566" y="362" width="18" height="146" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+  <rect x="556" y="342" width="38" height="24" rx="4" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+  <text x="594" y="452" font-size="13" fill="#6B7280">pied</text>
+
+  <!-- grille et hélice -->
+  <ellipse cx="770" cy="297" rx="42" ry="205" fill="#FAFAFA" stroke="#9CA3AF" stroke-width="2"/>
+  <ellipse cx="770" cy="297" rx="26" ry="205" fill="none" stroke="#D1D5DB" stroke-width="1"/>
+  <ellipse cx="770" cy="297" rx="10" ry="205" fill="none" stroke="#D1D5DB" stroke-width="1"/>
+  <ellipse cx="776" cy="205" rx="9" ry="78" transform="rotate(-10 776 205)" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+  <ellipse cx="776" cy="389" rx="9" ry="78" transform="rotate(10 776 389)" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+  <rect x="742" y="278" width="24" height="38" rx="5" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.2"/>
+  <text x="770" y="522" text-anchor="middle" font-size="13" fill="#374151">hélice à 3 pales, grille</text>
+
+  <!-- carter moteur -->
+  <rect x="712" y="292" width="32" height="10" fill="#D1D5DB" stroke="#9CA3AF" stroke-width="1"/>
+  <rect x="430" y="250" width="270" height="95" rx="47" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5"/>
+  <rect x="690" y="245" width="22" height="105" rx="6" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="565" y="306" text-anchor="middle" font-size="13" fill="#6B7280">carter moteur</text>
+
+  <!-- bouton d'oscillation -->
+  <rect x="455" y="216" width="15" height="35" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2"/>
+  <ellipse cx="462.5" cy="215" rx="12" ry="5" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.2"/>
+
+  <!-- 4 fils : VCC rouge, GND noir, SCL jaune, SDA bleu -->
+  <path d="M310,254 C400,254 440,128 553,239" fill="none" stroke="#DC2626" stroke-width="2.6"/>
+  <path d="M310,262 C404,262 444,134 553,242" fill="none" stroke="#111827" stroke-width="2.6"/>
+  <path d="M310,270 C408,270 448,140 553,245" fill="none" stroke="#EAB308" stroke-width="2.6"/>
+  <path d="M310,278 C412,278 452,146 553,248" fill="none" stroke="#1D4ED8" stroke-width="2.6"/>
+  <text x="318" y="322" font-size="13" fill="#374151">4 fils, I2C</text>
+  <text x="318" y="339" font-size="13" fill="#374151">100 kHz</text>
+
+  <!-- module MPU6050 -->
+  <rect x="552" y="236" width="12" height="14" fill="#111827"/>
+  <rect x="564" y="237" width="52" height="13" rx="1.5" fill="#111827"/>
+  <rect x="584" y="239" width="9" height="8" fill="#4B5563"/>
+  <circle cx="571" cy="243.5" r="2.2" fill="#EF4444"/>
+  <text x="470" y="96" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Module MPU6050</text>
+  <text x="470" y="114" text-anchor="middle" font-size="13" fill="#374151">scotché à plat sur le carter</text>
+  <line x1="505" y1="120" x2="578" y2="233" stroke="#6B7280" stroke-width="1"/>
+
+  <!-- axes du capteur -->
+  <line x1="606" y1="226" x2="656" y2="226" stroke="#111827" stroke-width="2" marker-end="url(#fleche)"/>
+  <text x="662" y="231" font-size="15" font-weight="bold" fill="#111827">X</text>
+  <line x1="606" y1="226" x2="606" y2="178" stroke="#111827" stroke-width="2" marker-end="url(#fleche)"/>
+  <text x="606" y="170" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">Z</text>
+  <circle cx="606" cy="226" r="6" fill="#FFFFFF" stroke="#111827" stroke-width="1.6"/>
+  <line x1="601.8" y1="221.8" x2="610.2" y2="230.2" stroke="#111827" stroke-width="1.6"/>
+  <line x1="601.8" y1="230.2" x2="610.2" y2="221.8" stroke="#111827" stroke-width="1.6"/>
+  <text x="594" y="214" text-anchor="end" font-size="15" font-weight="bold" fill="#111827">Y</text>
+
+  <!-- légende des axes -->
+  <rect x="40" y="390" width="330" height="112" rx="8" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.2"/>
+  <text x="56" y="416" font-size="14" font-weight="bold" fill="#111827">Axes du capteur</text>
+  <text x="56" y="441" font-size="13" fill="#111827">X : axial, vers les pales</text>
+  <text x="56" y="463" font-size="13" fill="#111827">Y : radial horizontal, s'éloigne du lecteur</text>
+  <text x="56" y="485" font-size="13" fill="#111827">Z : radial vertical, vers le haut</text>
+</svg>
