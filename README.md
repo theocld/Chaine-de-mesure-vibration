@@ -69,7 +69,7 @@ Caractéristiques déduites :
 - **Bruit attendu** : sur la bande du filtre, la densité de 400 µg/√Hz donne quelques mg efficaces. Le bruit mesuré à l'arrêt est de 2,8 à 3,8 mg selon l'axe.
 - **Usage en vibration** : un MEMS grand public mesure jusqu'au continu, ce qui permet de lire son orientation par la gravité. En revanche, sa bande et sa résolution sont loin de celles d'un accéléromètre piézoélectrique industriel.
 
-Sources : [fiche technique MPU-6000/MPU-6050, rév. 3.4](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf), document « MPU-6000 and MPU-6050 Register Map and Descriptions » pour le filtre interne, [fiche technique Joy-IT SEN-MPU6050](https://joy-it.net/files/files/Produkte/SEN-MPU6050/SEN-MPU6050_Datasheet_2021-11-04.pdf).
+Sources : [fiche technique Joy-IT SEN-MPU6050](https://joy-it.net/files/files/Produkte/SEN-MPU6050/SEN-MPU6050_Datasheet_2021-11-04.pdf).
 
 ### Carte d'acquisition
 
