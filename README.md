@@ -126,7 +126,7 @@ Deux programmes sur le PC et un sur l'ESP32 : l'ESP32 mesure, `capture.py` récu
 **Programme de l'ESP32** ([`firmware/main.py`](firmware/main.py), MicroPython), lancé automatiquement à la mise sous tension.
 
 1. Configure le MPU6050 : registre `0x6B` à `0x01` (sortie de veille), `0x1A` à `0x01` (filtre interne 184 Hz), `0x1C` à `0x00` (étendue ±2 g).
-2. Se connecte au Wi-Fi avec les identifiants de `config_wifi.py`, fichier séparé et jamais publié (modèle : [`firmware/config_wifi.example.py`](firmware/config_wifi.example.py)). Affiche son adresse IP.
+2. Se connecte au Wi-Fi avec les identifiants de `config_wifi.py` (modèle : [`firmware/config_wifi.example.py`](firmware/config_wifi.example.py)). Affiche son adresse IP.
 3. À chaque connexion du PC, enregistre une salve : 2048 lectures des registres `0x3B` à `0x40`, cadencées sur l'horloge en microsecondes, avec l'instant réel de chaque lecture.
 4. Une lecture ratée est retentée 3 fois, avec réinitialisation du bus. Un point perdu est remplacé par le précédent et compté.
 5. Envoie une ligne `t_us,ax,ay,az` par point, puis `# points perdus : N`. En cas d'erreur, envoie un message et reste en écoute.
