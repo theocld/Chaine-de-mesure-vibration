@@ -1,4 +1,4 @@
-# Analyse vibratoire d'un ventilateur par accéléromètre MEMS
+# Analyse vibratoire d'un ventilateur par accéléromètre 
 
 Chaîne de mesure vibratoire complète, du capteur au diagnostic : un accéléromètre 3 axes MPU6050 posé sur le moteur d'un ventilateur, lu à 500 Hz par un ESP32, transmis en Wi-Fi au PC, puis analysé par transformée de Fourier.
 
