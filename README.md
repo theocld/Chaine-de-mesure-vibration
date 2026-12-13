@@ -112,12 +112,6 @@ Le module est relié à la carte d'extension de l'ESP32 par 4 fils femelle-femel
 
 **Pose** : module à plat sur le dessus du carter moteur, à côté du bouton d'oscillation, composants vers le haut, fixé au ruban adhésif. Les axes du capteur sont alors :
 
-| Axe | Direction | Rôle pour la machine |
-| --- | --- | --- |
-| X | Vers les pales | Axial (le long de l'arbre) |
-| Y | Horizontal, perpendiculaire à l'arbre | Radial horizontal |
-| Z | Vertical | Radial vertical |
-
 <p align="center">
   <img src="docs/schema_banc.svg" alt="Schéma du banc vu de côté : PC relié à l'ESP32 par USB et Wi-Fi, ESP32 relié au module MPU6050 par quatre fils, module à plat sur le carter moteur avec les axes X vers les pales, Z vers le haut et Y perpendiculaire au dessin" width="760">
 </p>
